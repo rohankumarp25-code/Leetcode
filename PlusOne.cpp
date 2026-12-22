@@ -28,7 +28,7 @@ public:
             digout.pop_back();
             digout.push_back(1);
             digout.push_back(0);
-        }
+        } 
         return digout;
     }
 };
